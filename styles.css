@@ -2,3 +2,43 @@
     padding: 0;
     margin: 0;
 }
+
+
+:root
+{
+
+    --palette-neutral-999: #090909;
+    --palette-neutral-800: #121212;
+    --palette-neutral-750: #242424;
+    --palette-neutral-500: #555555;
+    --palette-neutral-300: #8f8f8f;
+    --palette-neutral-150: #afafaf;
+    --palette-neutral-000: #ffffff;
+
+    --eva-orange: #f29b02;
+    --eva-gray: #6d667d;
+    --eva-white: #f3f2f7;
+
+
+}
+
+:root, [data-theme="eva-00"]{
+    --00-black: #150e02;
+    --00-green: #162e15;
+    --00-red: #903437;
+}
+:root, [data-theme="eva-01"]{
+    --01-purple500: #a373c3;
+    --01-purple700: #5f2e65;
+    --01-purple300: #f7d5f7;
+
+    --01-green300: #96d64d;
+    --01-green500: #407154;
+    --01-blue100: #97aad4;
+}
+
+:root, [data-theme=eva-02]{
+    --02-red500: #d84c2e;
+    --02-red700: #7f3c39;
+    --02-red100: #f3b6a2;
+}
