@@ -47,24 +47,12 @@
 
 
 /* ##### horizontal borders #####*/
-.horizontal-border1{
+.horizontal-border{
     display: grid;
     min-width: 100%;
     min-height: 30px;
     background-image: repeating-linear-gradient(
           45deg,
-          color-mix(in srgb, var(--02-red500) 100%, transparent) 0 8px,
-          color-mix(in srgb, var(--02-red500) 0%, transparent) 8px 12px
-        );
-}
-
-
-.horizontal-border2{
-    display: grid;
-    min-width: 100%;
-    min-height: 30px;
-    background-image: repeating-linear-gradient(
-         135deg,
           color-mix(in srgb, var(--02-red500) 100%, transparent) 0 8px,
           color-mix(in srgb, var(--02-red500) 0%, transparent) 8px 12px
         );
@@ -79,13 +67,17 @@
 
 /* ##### MAIN #####*/
 main{
+    position: relative;
     min-height: 500px;
+    max-height: 500px;
     margin-top: 0.1rem;
 }
 
     .main-hud-wrapper{
         display: flex;
+        position: relative;
         justify-content: space-between;
+        height: 500px;
         
         
         color: var(--eva-white);
@@ -94,6 +86,7 @@ main{
             display: grid;
 
             width: fit-content;
+            height: fit-content;
 
             padding: 0.5rem;
             padding-right: 1.5rem;
@@ -106,11 +99,38 @@ main{
 
         .terminal-right-wrapper {
             display: grid;
+            align-items: space-around;
+            justify-content: end;
 
             width: fit-content;
+            height: fit-content;
             padding: 0.5rem;
             padding-left: 1.5rem;
 
-            border: 2px solid var(--02-red500);
+            
 
         }
+
+            .terminal-right-bottom{
+
+                justify-self: end;
+                width: fit-content;
+
+                text-align: center;
+
+                border: 2px solid var(--02-red500);
+            }
+
+
+
+
+    .terminal-bottom-mid{
+        display: flex;
+        position: absolute;
+        bottom: 4rem;
+
+        width: 100%;
+
+        justify-content: center;
+        background-color: color-mix(in srgb, var(--02-red500) 30%);
+    }
