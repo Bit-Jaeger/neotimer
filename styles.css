@@ -71,6 +71,46 @@
 }
 
 
+
+
+
+
+
+
+/* ##### MAIN #####*/
 main{
     min-height: 500px;
+    margin-top: 0.1rem;
 }
+
+    .main-hud-wrapper{
+        display: flex;
+        justify-content: space-between;
+        
+        
+        color: var(--eva-white);
+    }
+        .terminal-left-wrapper {
+            display: grid;
+
+            width: fit-content;
+
+            padding: 0.5rem;
+            padding-right: 1.5rem;
+
+            color: var(--eva-white);
+            border: 2px solid var(--02-red500);
+
+            }
+
+
+        .terminal-right-wrapper {
+            display: grid;
+
+            width: fit-content;
+            padding: 0.5rem;
+            padding-left: 1.5rem;
+
+            border: 2px solid var(--02-red500);
+
+        }
