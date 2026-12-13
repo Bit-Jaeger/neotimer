@@ -42,3 +42,34 @@
     --02-red700: #7f3c39;
     --02-red100: #f3b6a2;
 }
+
+
+
+/* ##### horizontal borders #####*/
+.horizontal-border1{
+    display: grid;
+    min-width: 100%;
+    min-height: 30px;
+    background-image: repeating-linear-gradient(
+          45deg,
+          color-mix(in srgb, var(--02-red500) 100%, transparent) 0 8px,
+          var(--palette-neutral-000) 8px 12px
+        );
+}
+
+
+.horizontal-border2{
+    display: grid;
+    min-width: 100%;
+    min-height: 30px;
+    background-image: repeating-linear-gradient(
+         135deg,
+          color-mix(in srgb, var(--02-red500) 100%, transparent) 0 8px,
+          var(--palette-neutral-000) 8px 12px
+        );
+}
+
+
+main{
+    min-height: 500px;
+}
