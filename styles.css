@@ -1,6 +1,7 @@
 *{
     padding: 0;
     margin: 0;
+    background-color: #000000;
 }
 
 
@@ -38,7 +39,7 @@
 }
 
 :root, [data-theme=eva-02]{
-    --02-red500: #d84c2e;
+    --02-red500: #ff2600;
     --02-red700: #7f3c39;
     --02-red100: #f3b6a2;
 }
@@ -53,7 +54,7 @@
     background-image: repeating-linear-gradient(
           45deg,
           color-mix(in srgb, var(--02-red500) 100%, transparent) 0 8px,
-          var(--palette-neutral-000) 8px 12px
+          color-mix(in srgb, var(--02-red500) 0%, transparent) 8px 12px
         );
 }
 
@@ -65,7 +66,7 @@
     background-image: repeating-linear-gradient(
          135deg,
           color-mix(in srgb, var(--02-red500) 100%, transparent) 0 8px,
-          var(--palette-neutral-000) 8px 12px
+          color-mix(in srgb, var(--02-red500) 0%, transparent) 8px 12px
         );
 }
 
