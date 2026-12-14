@@ -134,3 +134,22 @@ main{
         justify-content: center;
         background-color: color-mix(in srgb, var(--02-red500) 30%);
     }
+
+
+
+
+
+
+
+.sin-sync-wrapper{
+    display: grid;
+
+    min-height: 30dvh;
+    border: 2px solid var(--eva-white);
+
+
+}
+    .sin-wave{
+        width: 100dvw;
+        height: 300px;
+    }
