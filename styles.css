@@ -1,0 +1,155 @@
+*{
+    padding: 0;
+    margin: 0;
+    background-color: #000000;
+}
+
+
+:root
+{
+
+    --palette-neutral-999: #090909;
+    --palette-neutral-800: #121212;
+    --palette-neutral-750: #242424;
+    --palette-neutral-500: #555555;
+    --palette-neutral-300: #8f8f8f;
+    --palette-neutral-150: #afafaf;
+    --palette-neutral-000: #ffffff;
+
+    --eva-orange: #f29b02;
+    --eva-gray: #6d667d;
+    --eva-white: #f3f2f7;
+
+
+}
+
+:root, [data-theme="eva-00"]{
+    --00-black: #150e02;
+    --00-green: #162e15;
+    --00-red: #903437;
+}
+:root, [data-theme="eva-01"]{
+    --01-purple500: #a373c3;
+    --01-purple700: #5f2e65;
+    --01-purple300: #f7d5f7;
+
+    --01-green300: #96d64d;
+    --01-green500: #407154;
+    --01-blue100: #97aad4;
+}
+
+:root, [data-theme=eva-02]{
+    --02-red500: #ff2600;
+    --02-red700: #7f3c39;
+    --02-red100: #f3b6a2;
+}
+
+
+
+/* ##### horizontal borders #####*/
+.horizontal-border{
+    display: grid;
+    min-width: 100%;
+    min-height: 30px;
+    background-image: repeating-linear-gradient(
+          45deg,
+          color-mix(in srgb, var(--02-red500) 100%, transparent) 0 8px,
+          color-mix(in srgb, var(--02-red500) 0%, transparent) 8px 12px
+        );
+}
+
+
+
+
+
+
+
+
+/* ##### MAIN #####*/
+main{
+    position: relative;
+    min-height: 500px;
+    max-height: 500px;
+    margin-top: 0.1rem;
+}
+
+    .main-hud-wrapper{
+        display: flex;
+        position: relative;
+        justify-content: space-between;
+        height: 500px;
+        
+        
+        color: var(--eva-white);
+    }
+        .terminal-left-wrapper {
+            display: grid;
+
+            width: fit-content;
+            height: fit-content;
+
+            padding: 0.5rem;
+            padding-right: 1.5rem;
+
+            color: var(--eva-white);
+            border: 2px solid var(--02-red500);
+
+            }
+
+
+        .terminal-right-wrapper {
+            display: grid;
+            align-items: space-around;
+            justify-content: end;
+
+            width: fit-content;
+            height: fit-content;
+            padding: 0.5rem;
+            padding-left: 1.5rem;
+
+            
+
+        }
+
+            .terminal-right-bottom{
+
+                justify-self: end;
+                width: fit-content;
+
+                text-align: center;
+
+                border: 2px solid var(--02-red500);
+            }
+
+
+
+
+    .terminal-bottom-mid{
+        display: flex;
+        position: absolute;
+        bottom: 4rem;
+
+        width: 100%;
+
+        justify-content: center;
+        background-color: color-mix(in srgb, var(--02-red500) 30%);
+    }
+
+
+
+
+
+
+
+.sin-sync-wrapper{
+    display: grid;
+
+    min-height: 30dvh;
+    border: 2px solid var(--eva-white);
+
+
+}
+    .sin-wave{
+        width: 100dvw;
+        height: 300px;
+    }
