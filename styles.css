@@ -159,7 +159,7 @@ main{
             animation: slide 6.5s linear infinite;
         }
         .wave-1-outline{
-            animation: slide 6.5s linear infinite;
+            animation: slide 6.5s linear infinite alternate;
         }
         @keyframes slide {
             0% {transform: translateX(0);}
