@@ -154,6 +154,11 @@ main{
         height: 300px;
     }
         .wave-1{
+
+            stroke-linecap: round;
+            animation: slide 6.5s linear infinite;
+        }
+        .wave-1-outline{
             animation: slide 6.5s linear infinite;
         }
         @keyframes slide {
