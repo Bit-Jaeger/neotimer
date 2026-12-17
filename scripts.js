@@ -28,5 +28,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // Create Object
 // Limit Amount via variable
-//Attribute: x values will probably be fixed -> y should alternate via amplitude var
+//Attribute: x slightly vary!:
+// every new curve shifted a little bit + -> y should alternate via amplitude var
 //I need to name them all and append - is this possible?
+
+// meaning there will be 5 left and 5 on the right
+const amountCurves = 5;

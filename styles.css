@@ -160,7 +160,7 @@ main{
         }
         .wave-1-outline{
             stroke-linecap: round;
-            animation: slide 6.5s linear infinite alternate;
+            animation: slide 15s ease-in-out infinite alternate;
         }
         @keyframes slide {
             0% {transform: translateX(0);}
