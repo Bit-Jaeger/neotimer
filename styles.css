@@ -159,6 +159,7 @@ main{
             animation: slide 6.5s linear infinite;
         }
         .wave-1-outline{
+            stroke-linecap: round;
             animation: slide 6.5s linear infinite alternate;
         }
         @keyframes slide {
