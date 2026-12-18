@@ -54,3 +54,15 @@ class sinCurve{
 //all appending them into the array 
 
 //then drawing them all
+//innerCurves.forEach()
+/*for (let i = 0; i < amountOfParticles; i++){
+    //create particles with random values 
+    
+    const xLocationRandom = (Math.random() * currentHeadingX) + (rect.left);
+    const yLocationRandom = (Math.random() * currentHeadingY) + (rect.top)
+    const xSpeedRandom = (Math.random() -0.5)* maxSpeedParticle;
+    const ySpeedRandom = (Math.random() -0.5)* maxSpeedParticle;
+    particles.push(new Particle(xLocationRandom, yLocationRandom, 10, 10, xSpeedRandom, ySpeedRandom));
+    
+}
+ */ 
