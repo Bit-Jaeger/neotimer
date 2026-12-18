@@ -25,12 +25,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 /* SINUS CURVES */
-
-// Create Object
-// Limit Amount via variable
-//Attribute: x slightly vary!:
-// every new curve shifted a little bit + -> y should alternate via amplitude var
-//I need to name them all and append - is this possible?
-
-// meaning there will be 5 left and 5 on the right
+//VIEWBOX OF SVG 1000x300
 const amountCurves = 5;
+// meaning there will be 5 left and 5 on the right // ALSO: 20 in total because
+// the borders are drawn as well.
+
+const maxAmplitude = 250;
+const length = 2000;
+
+//Coloring Variables
+const leftInnerColor = "#a373c3";
+
+// Create Object 
+//Attribute: x slightly vary!: 
+// every new curve shifted a little bit +x -> y should alternate via amplitude var
+
+let innerCurves = [];
+//####### INNER SIN CURVE
+class sinCurve{
+    constructor (x, y, amp, color){
+        this.x = x;
+        this.y = y;
+        this.amp = amp;
+        this.color = color;
+    }
+}
+
+//all appending them into the array 
+
+//then drawing them all
