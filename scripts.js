@@ -68,12 +68,28 @@ for (let i = 0; i < amountCurves; i++) {
     let amp = height * (maxAmplitude/100);
 //Color
     //just use const declared outside
+    let color = leftInnerColor;
 //pushing them into innerCurves[i] in the end    
-    innerCurves.push(new sinCurve(x, y, amp, leftInnerColor)); 
+    innerCurves.push(new sinCurve(x, y, amp, color)); 
 }
 
 
 // STRING CONSTRUCTOR FOR DRAWING FUNCTION
+let innerCurveStrings = [];
+innerCurves.forEach(createPathString);
+
+function createPathString(){
+    let i = 0;
+    let string="";
+    
+    let stringX = this.x;
+    let stringY = this.y;
+    let stringAmp = this.amp;
+    let stringColor = this.color;
+
+
+    i = i++;
+}
 
 
 
@@ -83,7 +99,6 @@ for (let i = 0; i < amountCurves; i++) {
 
 
 
-//innerCurves.forEach()
 /*for (let i = 0; i < amountOfParticles; i++){
     //create particles with random values 
     
