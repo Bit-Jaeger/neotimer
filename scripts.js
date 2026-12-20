@@ -17,8 +17,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const jsWave = document.createElementNS(svgNS, "path");
     jsWave.setAttribute("d", "M 10,250 C 125,50 125,0 250 200");
     jsWave.setAttribute("stroke", "#0000FF");
-    jsWave.setAttribute("stroke-width", "5");
+    jsWave.setAttribute("stroke-width", "9");
     jsWave.setAttribute("fill", "none");
+   // jsWave.setAttribute("stroke-dasharray", "4 4");
 
     document.querySelector("svg").appendChild(jsWave);
 });
@@ -26,12 +27,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* SINUS CURVES */
 //VIEWBOX OF SVG 1000x300
-const amountCurves = 5;
-// meaning there will be 5 left and 5 on the right // ALSO: 20 in total because
-// the borders are drawn as well.
 
-const maxAmplitude = 250;
+
+//svg
 const length = 2000;
+const height = 300;
+
+//maxAmplitude in % of height!
+const maxAmplitude = 100;
+const amountAmplitudes = 10;
+//Offset of X value between each Curve
+const curveOffset = 50;
+
+//amount of curves -> *4 because corresponds to each "side" and needs borders as well
+const amountCurves = 5;
+ 
+//y beginning -> can archieve offset on Y-Axis
+const yOffset= 0;
+
 
 //Coloring Variables
 const leftInnerColor = "#a373c3";
@@ -51,6 +64,27 @@ class sinCurve{
     }
 }
 
+// ######### Instancing leftInnerCurves #########
+for (let i = 0; i < amountCurves; i++) {
+//Calculating all curves
+//X
+    //gap between amplitudes
+    let gap = length/amountAmplitudes;
+    //offset
+    let x = gap + (i * curveOffset);
+
+//Y
+    let y = yOffset;
+
+//Amplitude
+    let amp = height * (maxAmplitude/100);
+
+//Color
+    //just use const declared outside
+
+    //pushing them into innerCurves[i] in the end    
+    innerCurves.push(new sinCurve(x, y, amp, leftInnerColor)); 
+}
 //all appending them into the array 
 
 //then drawing them all
