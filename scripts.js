@@ -87,6 +87,7 @@ function createPathString(){
     let stringAmp = this.amp;
     let stringColor = this.color;
 
+    let stringJoined = "";
 
     i = i++;
 }
