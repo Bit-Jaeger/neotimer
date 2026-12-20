@@ -7,11 +7,6 @@ svg = document.getElementById("svg-sin");
 wave1 = document.getElementById("wave1-outline");
 
 
-/*
-jsWave = document.createElementNS(svgNS,"path");
-
-jsWave.setAttribute("d", "M 5,250 C 133,71 125,0 250,200");*/
-
 
 document.addEventListener("DOMContentLoaded", () => {
     const jsWave = document.createElementNS(svgNS, "path");
@@ -27,27 +22,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* SINUS CURVES */
 //VIEWBOX OF SVG 1000x300
-
-
 //svg
 const length = 2000;
 const height = 300;
-
 //maxAmplitude in % of height!
 const maxAmplitude = 100;
 const amountAmplitudes = 10;
 //Offset of X value between each Curve
 const curveOffset = 50;
-
 //amount of curves -> *4 because corresponds to each "side" and needs borders as well
 const amountCurves = 5;
- 
 //y beginning -> can archieve offset on Y-Axis
 const yOffset= 0;
-
-
 //Coloring Variables
 const leftInnerColor = "#a373c3";
+
+
 
 // Create Object 
 //Attribute: x slightly vary!: 
@@ -72,22 +62,27 @@ for (let i = 0; i < amountCurves; i++) {
     let gap = length/amountAmplitudes;
     //offset
     let x = gap + (i * curveOffset);
-
 //Y
     let y = yOffset;
-
 //Amplitude
     let amp = height * (maxAmplitude/100);
-
 //Color
     //just use const declared outside
-
-    //pushing them into innerCurves[i] in the end    
+//pushing them into innerCurves[i] in the end    
     innerCurves.push(new sinCurve(x, y, amp, leftInnerColor)); 
 }
-//all appending them into the array 
 
-//then drawing them all
+
+// STRING CONSTRUCTOR FOR DRAWING FUNCTION
+
+
+
+
+
+
+
+
+
 //innerCurves.forEach()
 /*for (let i = 0; i < amountOfParticles; i++){
     //create particles with random values 
