@@ -16,6 +16,8 @@ document.addEventListener("DOMContentLoaded", () => {
     jsWave.setAttribute("fill", "none");
    // jsWave.setAttribute("stroke-dasharray", "4 4");
 
+
+   // getting the svg into the html document!
     document.querySelector("svg").appendChild(jsWave);
 });
 
@@ -76,18 +78,27 @@ for (let i = 0; i < amountCurves; i++) {
 
 // STRING CONSTRUCTOR FOR DRAWING FUNCTION
 let innerCurveStrings = [];
-innerCurves.forEach(createPathString);
 
-function createPathString(){
+
+for (let i=0; i < innerCurves.length; i++){
+    createPathString(innerCurves[i], i);
+}
+
+
+
+function createPathString(curve, index){
     let i = 0;
-    let string="";
     
-    let stringX = this.x;
-    let stringY = this.y;
-    let stringAmp = this.amp;
-    let stringColor = this.color;
+    let stringX = curve.x;
+    let stringY = curve.y;
+    let stringAmp = curve.amp;
+    let stringColor = curve.color;
 
-    let stringJoined = "";
+
+
+    //NON FUNCTIONAL!!! BUT THIS IS HOW TO CONCAT THE STRINGS
+    let stringJoined = `${stringX} ${stringY} ${stringAmp} ${stringColor}`;
+    console.log(stringJoined);
 
     i = i++;
 }
