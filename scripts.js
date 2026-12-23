@@ -57,6 +57,8 @@ class sinCurve{
 }
 
 // ######### Instancing leftInnerCurves #########
+//SOMEHOW MAKES NO SENSE?? BECAUSE I JUST NEED THE STARTING POINTS AND LET THE GAP 
+//AND ALL BE CALCULATED BY ANOTHER FUNCTION I GUESS
 for (let i = 0; i < amountCurves; i++) {
 //Calculating all curves
 //X
@@ -85,7 +87,8 @@ for (let i=0; i < innerCurves.length; i++){
 }
 
 
-
+//TODO: removing color and making own function for it
+//TODO: Come up with algorithm to calc the points for sin waves in svg
 function createPathString(curve, index){
     let i = 0;
     
