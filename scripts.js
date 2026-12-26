@@ -11,7 +11,7 @@ wave1 = document.getElementById("wave1-outline");
 document.addEventListener("DOMContentLoaded", () => {
     const jsWave = document.createElementNS(svgNS, "path");
     jsWave.setAttribute("d", `M 0,150 
-    q 5 300 50 0 t 100 0 150 30`);/*
+    q 50 300 100 0 t 150 0 200 0 250 0`);/*
     q 5 20 10 0 t 10 0 10 0 10 0 10 0 
     q 5 40 10 0 t 10 0 10 0 10 0 10 0 
     q 5 -20 10 0 t 10 0 10 0 10 0 10 0 10`);
