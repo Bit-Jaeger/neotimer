@@ -10,7 +10,11 @@ wave1 = document.getElementById("wave1-outline");
 
 document.addEventListener("DOMContentLoaded", () => {
     const jsWave = document.createElementNS(svgNS, "path");
-    jsWave.setAttribute("d", "M 10,250 C 125,50 125,0 250 200");
+    jsWave.setAttribute("d", `M 0,150 
+    q 5 300 10 0 t 10 0 10 0 10 0 10 0 
+    q 5 20 10 0 t 10 0 10 0 10 0 10 0 
+    q 5 40 10 0 t 10 0 10 0 10 0 10 0 
+    q 5 -20 10 0 t 10 0 10 0 10 0 10 0 10`);
     jsWave.setAttribute("stroke", "#0000FF");
     jsWave.setAttribute("stroke-width", "9");
     jsWave.setAttribute("fill", "none");
